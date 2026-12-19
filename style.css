@@ -1,0 +1,19 @@
+.cart{
+    width: 300px;
+    border: 2px solid blue;
+    margin: 200px 100px 50px 150px;
+    margin-left: 200px;
+    margin-left: auto;
+    margin:auto;
+    padding: 20px;
+    padding-top: 20px;
+}
+.cart img{
+    width: 100%;
+}
+.cart button{
+    width: 100;
+    background-color: rgb(255, 0, 81);
+    color: honeydew;
+    font-size:24px ;
+}
